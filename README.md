@@ -16,3 +16,16 @@ Random walk through your Logseq notes.
 * Add random step size setting. 
   One show in main area, others show in the right sidebar.
   ps: You can use logseq built in shortcut `cmd + c cmd + c` to clear the right sidebar.
+
+### Development
+
+Requires Node.js 18+ and pnpm.
+
+```bash
+pnpm install
+pnpm build   # writes dist/index.html and dist/index.js
+```
+
+Logseq loads this folder as a developer plugin through `package.json` → `main`
+(`dist/index.html`), so run the build before loading it and reload the plugin
+(or restart Logseq) after rebuilding. `pnpm dev` rebuilds on change.

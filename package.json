@@ -4,9 +4,10 @@
   "author": "TankCool",
   "main": "dist/index.html",
   "description": "Random walk through your Logseq notes.",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
-    "dev": "parcel index.html --port 1235",
-    "build": "parcel build --public-url ./ --no-source-maps index.html  --no-minify"
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs"
   },
   "logseq": {
     "title": "Random Note",
@@ -17,18 +18,10 @@
     "@logseq/libs": "^0.0.14"
   },
   "devDependencies": {
-    "parcel-bundler": "^1.12.5"
+    "esbuild": "^0.28.2"
   },
   "license": "MIT",
   "browserslist": [
     "chrome 80"
-  ],
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "core-js",
-      "deasync",
-      "fsevents",
-      "parcel-bundler"
-    ]
-  }
+  ]
 }
